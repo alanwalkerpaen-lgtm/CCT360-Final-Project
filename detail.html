@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Gallery | MOMENTS.</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Navigation -->
+    <header class="site-header">
+        <nav class="navbar navbar-expand-md container" aria-label="Main navigation">
+
+            <a class="navbar-brand logo" href="index.html">MOMENTS.</a>
+
+            <button class="btn-outline theme-primary menu-toggle"
+                type="button"
+                data-bs-toggle="drawer"
+                data-bs-target="#navigation"
+                aria-controls="navigation">
+                Menu
+            </button>
+
+            <div class="desktop-links navbar-nav">
+                <a class="nav-link" href="index.html">Home</a>
+                <a class="nav-link active" aria-current="page" href="detail.html">Gallery</a>
+                <a class="nav-link" href="contact.html">Contact</a>
+            </div>
+
+            <dialog class="drawer drawer-end" id="navigation" aria-label="Navigation">
+
+                <div class="drawer-header">
+                    <h2 class="drawer-title">Menu</h2>
+
+                    <button class="btn-outline theme-primary"
+                        type="button"
+                        id="close-menu">
+                        Close
+                    </button>
+                </div>
+
+                <div class="drawer-body">
+                    <div class="navbar-nav">
+                        <a class="nav-link" href="index.html">Home</a>
+                        <a class="nav-link active" aria-current="page" href="detail.html">Gallery</a>
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </div>
+                </div>
+
+            </dialog>
+
+            <div class="nav-tools">
+
+                <button class="btn-outline theme-primary"
+                    id="theme-toggle"
+                    type="button"
+                    aria-pressed="false">
+                    Dark mode
+                </button>
+
+                <span class="saved-count" aria-live="polite">
+                    Saved: <span id="saved-count">0</span>
+                </span>
+
+            </div>
+
+        </nav>
+    </header>
+
+    <main id="main" class="container detail-page">
+
+        <a class="back-link" href="index.html#gallery">
+            Back to Gallery
+        </a>
+
+        <h1 id="detail-title">Photo Details</h1>
+
+        <p class="lead" id="detail-description">
+            Discover the story behind each photograph.
+        </p>
+
+        <div class="row g-4">
+
+            <!-- Main content -->
+            <div class="md:col-8">
+
+                <figure>
+                    <img id="detail-image"
+                        class="detail-image"
+                        alt="Selected photograph from the gallery"
+                        hidden>
+
+                    <figcaption id="detail-caption"></figcaption>
+                </figure>
+
+                <section class="detail-section">
+
+                    <h2>Overview</h2>
+
+                    <p id="detail-overview">
+                        Every photograph captures a special moment
+                        from my everyday life.
+                    </p>
+
+                    <div id="extra-content" hidden>
+                        <p id="detail-story"></p>
+                    </div>
+
+                    <button class="btn-solid theme-primary"
+                        id="read-more"
+                        type="button"
+                        aria-expanded="false"
+                        aria-controls="extra-content">
+                        Read More
+                    </button>
+
+                </section>
+
+                <!-- FAQ accordion -->
+                <section class="detail-section">
+
+                    <h2>Frequently Asked Questions</h2>
+
+                    <div class="accordion" id="photo-faq">
+
+                        <details class="accordion-item">
+                            <summary class="accordion-header">
+                                Who took these photographs?
+                            </summary>
+
+                            <div class="accordion-body">
+                                These photographs were taken by Ha Yoon Kim
+                                as part of a personal photography collection.
+                            </div>
+                        </details>
+
+                        <details class="accordion-item">
+                            <summary class="accordion-header">
+                                What is the purpose of this gallery?
+                            </summary>
+
+                            <div class="accordion-body">
+                                This gallery shares personal memories,
+                                everyday experiences and meaningful moments.
+                            </div>
+                        </details>
+
+                        <details class="accordion-item">
+                            <summary class="accordion-header">
+                                Can I save my favourite photographs?
+                            </summary>
+
+                            <div class="accordion-body">
+                                Yes. Return to the homepage and select
+                                the Save button on any photograph.
+                            </div>
+                        </details>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+            <!-- Sidebar -->
+            <aside class="md:col-4">
+
+                <div class="detail-sidebar">
+
+                    <h2>Photo Information</h2>
+
+                    <dl class="photo-metadata">
+
+                        <dt>Photographer</dt>
+                        <dd>Ha Yoon Kim</dd>
+
+                        <dt>Category</dt>
+                        <dd id="detail-category"></dd>
+
+                        <dt>Location</dt>
+                        <dd id="detail-location"></dd>
+
+                        <dt>Collection</dt>
+                        <dd>MOMENTS.</dd>
+
+                    </dl>
+
+                    <button class="btn-outline theme-primary"
+                        id="detail-save"
+                        type="button"
+                        aria-pressed="false">
+                        Save Photo
+                    </button>
+
+                </div>
+
+                <!-- Custom CSS Grid -->
+                <div class="detail-sidebar">
+
+                    <h2>About the Gallery</h2>
+
+                    <div class="stats-grid">
+
+                        <div class="stat-box">
+                            <strong>8</strong>
+                            <span>Photographs</span>
+                        </div>
+
+                        <div class="stat-box">
+                            <strong>1</strong>
+                            <span>Photographer</span>
+                        </div>
+
+                        <div class="stat-box">
+                            <strong>2026</strong>
+                            <span>Project Year</span>
+                        </div>
+
+                        <div class="stat-box">
+                            <strong>UTM</strong>
+                            <span>University</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <p>&copy; CCT360 Final Project | Ha Yoon Kim</p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="detail.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+    </footer>
+
+    <!-- JavaScript -->
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/data.js" defer></script>
+    <script type="module" src="js/main.js"></script>
+
+</body>
+</html>
